@@ -293,3 +293,5 @@ short version:
 <img src="docs/assets/divider.svg" alt="" width="100%"/>
 <sub>Built by <a href="https://github.com/RRonium">@RRonium</a> · prices from Finnhub and Yahoo Finance · headlines from Livemint, Economic Times, Moneycontrol, CNBC, BBC, Nikkei Asia and more · macro data from the World Bank (CC BY 4.0)</sub>
 </div>
+
+<!-- authorship check -->
